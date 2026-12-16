@@ -1,0 +1,593 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rajasthan School Vacancy Hub</title>
+<meta name="claude:search" content="An unofficial hub of sanctioned, filled and vacant posts in Rajasthan government secondary and senior secondary schools, from public Shala Darpan school profiles. Browse every post type such as Basic Computer Instructor or Senior Teacher, filter by district, block, subject and status, and look up any school. Deep green header with coral vacancy bars, like a public data tracker.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700&family=Inter:wght@400;500;600&display=swap">
+<style>
+:root{color-scheme:light dark;--g:#00463c;--lime:#e6f5c8;--coral:#ff6f59;--vac:light-dark(#e0472f,#ff7a66);--bg:light-dark(#fff,#0e1513);--ink:light-dark(#14201d,#e8efec);--mut:light-dark(#5a6a66,#9fb0ab);--line:light-dark(#dde5e2,#26332f);--soft:light-dark(#f2f6f4,#16201d);--fill:light-dark(#00463c,#7fc8a9);--acc:light-dark(#00634f,#9fe0c3)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Inter Tight",Inter,sans-serif;line-height:1.08;margin:0}
+a{color:var(--acc)}button,input,select{font:inherit;font-size:16px}
+.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+.scroll{overflow-x:auto}
+button,select,input{min-height:44px;border-radius:10px}
+:focus-visible{outline:3px solid var(--coral);outline-offset:2px}
+.num{font-variant-numeric:tabular-nums}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.top{background:var(--g);color:#fff}
+.nav{display:flex;flex-wrap:wrap;align-items:center;gap:6px 18px;padding-block:14px}
+@media(max-width:600px){.brand{flex-basis:100%}}
+.brand{font:700 18px "Inter Tight",sans-serif;color:#fff;text-decoration:none;margin-inline-end:auto}
+.nav a.l{color:var(--lime);text-decoration:none;padding:10px 4px;font-weight:500}
+.nav a.l[aria-current]{color:#fff;box-shadow:inset 0 -2px var(--coral)}
+.by{font-size:14px;color:var(--lime);border:1px solid #ffffff40;border-radius:99px;padding:5px 12px}
+.by b{color:#fff}
+</style>
+<header class="top">
+  <div class="wrap nav">
+    <a class="brand" href="#home">Rajasthan School Vacancy Hub</a>
+    <a class="l" href="#home" id="n-home">Post types</a>
+    <a class="l" href="#schools" id="n-schools">Find a school</a>
+    <span class="by">Made by <b>ADI</b></span>
+  </div>
+</header>
+
+<style>
+.hero{background:var(--g);color:#fff;padding:18px 0 34px}
+.hero .g{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:28px 40px;align-items:start}
+@media(max-width:860px){.hero .g{grid-template-columns:minmax(0,1fr)}}
+.hero h1{font-size:clamp(30px,4.4vw,50px);letter-spacing:-.01em}
+.hero p.sub{color:var(--lime);margin:14px 0 0;max-width:60ch}
+.figs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;margin-top:26px;border-top:1px solid #ffffff38}
+.figs div{padding:12px 12px 12px 0;border-bottom:1px solid #ffffff38}
+.figs b{display:block;font:700 clamp(22px,2.6vw,30px) "Inter Tight",sans-serif}
+.figs span{font-size:13px;color:var(--lime)}
+.figs .v b{color:var(--coral)}
+.chart h2{font-size:17px;color:var(--lime);font-weight:600;margin-bottom:12px}
+.bars{display:grid;gap:9px}
+.br{display:grid;grid-template-columns:minmax(0,11em) minmax(0,1fr) 4.6em;gap:10px;align-items:center;color:#fff;text-decoration:none;font-size:14px}
+.br:hover .nm{text-decoration:underline}
+.br .nm{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.trk{display:flex;height:20px;background:#ffffff14;border-radius:4px;overflow:hidden}
+.trk i{display:block;height:100%}
+.trk .f{background:var(--lime)}.trk .v{background:var(--coral)}
+.br .n{text-align:end;font-weight:600;color:var(--coral)}
+.key{display:flex;gap:16px;font-size:13px;color:var(--lime);margin-top:12px;flex-wrap:wrap}
+.key i{display:inline-block;width:12px;height:12px;border-radius:3px;vertical-align:-1px;margin-inline-end:6px}
+.hrow{display:flex;align-items:center;gap:18px;margin-top:22px;flex-wrap:wrap}
+.hrow p{margin:0;max-width:30ch;font-size:15px;color:var(--lime)}
+.hrow p b{color:#fff;font-size:18px}
+.ring text{font-family:"Inter Tight",sans-serif}
+.cats{background:var(--lime);color:#13211d;padding:22px 0}
+.cats .g{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:12px}
+.cc{display:flex;gap:12px;align-items:center;background:#ffffffa6;border:0;border-radius:14px;padding:12px 14px;text-align:start;color:#13211d;cursor:pointer}
+.cc:hover{background:#fff}
+.cc b{display:block;font:700 16px/1.2 "Inter Tight",sans-serif}
+.cc span{font-size:13px;color:#3d4f4a}
+.cc .vv{color:#c4321c;font-weight:600}
+</style>
+<section class="hero" id="v-home-hero">
+  <div class="wrap g">
+    <div>
+      <h1 id="h-title">Loading the latest snapshot…</h1>
+      <p class="sub" id="h-sub">Sanctioned posts in Rajasthan government secondary and senior secondary schools, from public Shala Darpan school profiles.</p>
+      <div class="hrow" id="h-ring"></div>
+      <div class="figs" id="h-figs"></div>
+    </div>
+    <div class="chart">
+      <h2>Most vacant seats, by post type</h2>
+      <div class="bars" id="h-bars"></div>
+      <div class="key"><span><i style="background:var(--lime)"></i>Filled</span><span><i style="background:var(--coral)"></i>Vacant</span><span>Tap a post to see every school</span></div>
+    </div>
+  </div>
+</section>
+<section class="cats" id="v-cats"><div class="wrap g" id="h-cats"></div></section>
+
+<style>
+main{padding:28px 0 40px}
+.heat{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,150px),1fr));gap:8px}
+.ht{border:0;border-radius:12px;padding:10px 12px;text-align:start;color:#13211d;cursor:pointer;display:grid;gap:2px;min-height:84px;transition:transform .12s}
+.ht:hover{transform:translateY(-2px)}
+.ht[aria-pressed=true]{outline:3px solid var(--ink);outline-offset:2px}
+.ht .n{font-size:12px;font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.ht b{font:700 24px/1 "Inter Tight",sans-serif}
+.ht span{font-size:12px}
+.ht.na{background:var(--soft);color:var(--mut)}
+.scale{display:flex;align-items:center;gap:10px;font-size:13px;color:var(--mut);margin:12px 0 0;flex-wrap:wrap}
+.scale i{display:block;width:180px;max-width:50%;height:10px;border-radius:5px;background:linear-gradient(90deg,#e6f5c8,color-mix(in oklab,#ff6f59 50%,#e6f5c8),#ff6f59)}
+.dpanel{margin-top:16px;border:1px solid var(--line);border-radius:16px;padding:18px;display:grid;grid-template-columns:auto minmax(0,1fr);gap:18px 26px;align-items:start}
+@media(max-width:700px){.dpanel{grid-template-columns:minmax(0,1fr)}}
+.dpanel h3{font-size:24px}
+.dpanel .ring{color:var(--ink)}
+.dpanel .acts{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}
+.pb{display:grid;gap:6px}
+.pb a{display:grid;grid-template-columns:minmax(0,12em) minmax(0,1fr) 3.6em;gap:8px;align-items:center;font-size:14px;color:var(--ink);text-decoration:none}
+.pb a:hover .nm{text-decoration:underline}
+.pb .nm{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.pb .t{display:flex;height:14px;border-radius:3px;overflow:hidden;background:var(--soft)}
+.pb .t i{height:100%}.pb .f{background:var(--fill)}.pb .v{background:var(--coral)}
+.pb .c{text-align:end;color:var(--vac);font-weight:600}
+#v-dist{margin-bottom:44px}.sec h2{font-size:clamp(24px,3vw,32px);margin-bottom:6px}
+.lead{color:var(--mut);margin:0 0 16px}
+.ctl{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 14px}
+.ctl input,.ctl select{border:1px solid var(--line);background:var(--bg);color:var(--ink);padding:8px 12px}
+.ctl input[type=search]{flex:1 1 240px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px}
+.chip{border:1px solid var(--line);background:var(--bg);color:var(--ink);padding:6px 14px;border-radius:99px;cursor:pointer}
+.chip[aria-pressed=true]{background:var(--g);border-color:var(--g);color:#fff}
+.plist{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:12px}
+.pc{display:block;border:1px solid var(--line);border-radius:14px;padding:14px 16px;text-decoration:none;color:var(--ink);background:var(--bg)}
+.pc:hover{border-color:var(--acc)}
+.pc h3{font-size:18px}
+.pc .hd{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px;align-items:center}
+.pc .ring{color:var(--ink)}
+.pc .cat{font-size:13px;color:var(--mut)}
+.pc .row{display:flex;justify-content:space-between;gap:10px;margin-top:10px;font-size:14px;flex-wrap:wrap}
+.pc .row b{font-size:17px}
+.pc .vr{color:var(--vac)}
+.mini{display:flex;height:8px;border-radius:4px;overflow:hidden;background:var(--soft);margin-top:10px}
+.mini .f{background:var(--fill)}.mini .v{background:var(--coral)}
+.note{font-size:14px;color:var(--mut);margin-top:14px}
+.empty{padding:30px;text-align:center;color:var(--mut);border:1px dashed var(--line);border-radius:14px}
+</style>
+<main>
+<div class="wrap">
+
+<section class="sec" id="v-dist">
+  <h2>Where the seats are empty</h2>
+  <p class="lead">Vacancy rate in each of Rajasthan's districts — the deeper the coral, the more sanctioned seats stand empty. Tap a district for its biggest gaps.</p>
+  <div class="ctl">
+    <select id="dz-p" aria-label="Post type"><option value="all">All post types</option></select>
+    <select id="dz-s" aria-label="Sort districts"><option value="rate">Highest vacancy rate</option><option value="vacant">Most vacant seats</option><option value="name">Name A–Z</option></select>
+  </div>
+  <div class="heat" id="dz-grid"></div>
+  <div class="scale"><span id="dz-min"></span><i></i><span id="dz-max"></span></div>
+  <div class="dpanel" id="dz-panel" hidden></div>
+</section>
+
+<section class="sec" id="v-home">
+  <h2>All post types</h2>
+  <p class="lead">Each card opens a statewide list for that post — every school, district and block, with filters.</p>
+  <div class="ctl">
+    <input type="search" id="p-q" placeholder="Search post type, e.g. computer, lecturer" aria-label="Search post types">
+    <select id="p-sort" aria-label="Sort">
+      <option value="vacant">Most vacant seats</option>
+      <option value="posts">Most sanctioned posts</option>
+      <option value="rate">Highest vacancy rate</option>
+      <option value="name">Name A–Z</option>
+    </select>
+  </div>
+  <div class="chips" id="p-cats"></div>
+  <div class="plist" id="p-list"></div>
+  <p class="note" id="p-omit"></p>
+</section>
+
+<style>
+.ph{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px 24px;align-items:center;margin-bottom:24px;background:var(--g);color:#fff;border-radius:20px;padding:24px 26px}
+.ph .cat{color:var(--lime);font-size:14px;margin-bottom:6px}
+.back{display:inline-block;padding:10px 0;font-weight:500}
+.ph h2{font-size:clamp(28px,4vw,44px)}
+.pfig{display:flex;flex-wrap:wrap;gap:8px 28px;margin-top:16px}
+.pfig b{display:block;font:700 26px "Inter Tight",sans-serif}
+.pfig span{font-size:13px;color:var(--lime)}
+.pfig .v b{color:var(--coral)}
+.ph .mini{height:10px;margin-top:16px;background:#ffffff1f}
+.ph .mini .f{background:var(--lime)}
+@media(max-width:560px){.ph{grid-template-columns:minmax(0,1fr)}.ph .rg{order:-1}}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:28px}
+@media(max-width:900px){.two{grid-template-columns:minmax(0,1fr)}}
+.box h3{font-size:19px;margin-bottom:10px}
+.db{display:grid;gap:6px}
+.dr{display:grid;grid-template-columns:minmax(0,8.5em) minmax(0,1fr) 3.6em;gap:8px;align-items:center;font-size:13px;background:none;border:0;color:var(--ink);text-align:start;padding:2px 0;min-height:30px;cursor:pointer;border-radius:6px}
+.dr:hover .dn{text-decoration:underline}
+.dr .t{display:flex;height:14px;border-radius:3px;overflow:hidden;background:var(--soft)}
+.dr .t i{height:100%}.dr .f{background:var(--fill)}.dr .v{background:var(--coral)}
+.dr .n{text-align:end;color:var(--vac);font-weight:600}
+.dr[aria-pressed=true]{background:var(--soft)}
+.more{margin-top:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);padding:8px 16px;cursor:pointer}
+.cnt{font-size:14px;color:var(--mut);margin:0 0 10px;display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center}
+.cnt b{color:var(--ink)}
+.btn{border:0;background:var(--g);color:#fff;padding:8px 16px;cursor:pointer;font-weight:600}
+.res{display:grid;gap:8px}
+.rc{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 12px;border:1px solid var(--line);border-radius:12px;padding:12px 14px;background:var(--bg);text-align:start;color:var(--ink);cursor:pointer;width:100%}
+.rc:hover{border-color:var(--acc)}
+.rc .s{font-weight:600}
+.rc .m{font-size:13px;color:var(--mut);grid-column:1}
+.rc .e{font-size:14px;grid-column:1}
+.pill{align-self:start;font-size:13px;font-weight:600;padding:3px 10px;border-radius:99px;white-space:nowrap}
+.pill.v{background:color-mix(in srgb,var(--coral) 22%,transparent);color:var(--vac)}
+.pill.f{background:color-mix(in srgb,var(--fill) 16%,transparent);color:var(--acc)}
+.load{padding:30px 0;color:var(--mut)}
+.prog{height:6px;background:var(--soft);border-radius:3px;overflow:hidden;max-width:360px;margin-top:10px}
+.prog i{display:block;height:100%;background:var(--coral);width:0}
+</style>
+<section class="sec" id="v-post" hidden>
+  <a class="back" href="#home">← All post types</a>
+  <div class="ph"><div><div class="cat" id="q-cat"></div><h2 id="q-name"></h2><div class="pfig" id="q-figs"></div><div class="mini" id="q-bar"></div></div><div class="rg" id="q-ring"></div></div>
+  <div id="q-load" class="load"></div>
+  <div class="two" id="q-body" hidden>
+    <div class="box">
+      <h3>Vacant seats by district</h3>
+      <p class="note" style="margin:0 0 10px">Tap a district to filter the list.</p>
+      <div class="db" id="q-dist"></div>
+      <button class="more" id="q-dmore" type="button">Show all districts</button>
+      <div id="q-subj" hidden><h3 style="margin-top:26px">Vacant seats by subject</h3><div class="db" id="q-subl"></div></div>
+    </div>
+    <div class="box">
+      <h3>Every sanctioned seat</h3>
+      <div class="ctl">
+        <input type="search" id="q-q" placeholder="School, code, village, employee or subject" aria-label="Search seats">
+        <select id="q-d" aria-label="District"></select>
+        <select id="q-b" aria-label="Block"></select>
+        <select id="q-s" aria-label="Status"><option value="all">All seats</option><option value="v">Vacant only</option><option value="f">Filled only</option></select>
+        <select id="q-sub" aria-label="Subject"></select>
+        <select id="q-cur" aria-label="Current status"></select>
+      </div>
+      <div class="cnt"><span id="q-cnt"></span><button class="btn" id="q-csv" type="button">Copy as CSV</button><span id="q-msg"></span></div>
+      <div class="res" id="q-res"></div>
+      <button class="more" id="q-more" type="button" hidden>Show 50 more</button>
+    </div>
+  </div>
+</section>
+
+<style>
+.shd{background:var(--g);color:#fff;border-radius:20px;padding:24px 26px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px 24px;align-items:center;margin:10px 0 20px}
+.shd .cat{color:var(--lime);font-size:14px;margin-bottom:6px}
+.shd h2{font-size:clamp(30px,4.4vw,46px)}
+.shd p{margin:10px 0 0;color:var(--lime);max-width:60ch}
+.shd .pfig span{color:var(--lime)}
+@media(max-width:560px){.shd{grid-template-columns:minmax(0,1fr)}.shd .rg{order:-1}}
+.sbox{background:var(--soft);border-radius:16px;padding:14px 14px 4px;margin-bottom:16px}
+.sbox .ctl{margin-bottom:10px}
+.sbox input[type=search]{flex-basis:100%;font-size:17px;min-height:50px}
+.hist{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px;align-items:end;margin:4px 0 18px}
+@media(max-width:560px){.hist{gap:4px}}
+.hb{border:0;background:none;color:var(--ink);cursor:pointer;display:grid;gap:4px;padding:4px;border-radius:10px;text-align:center;min-height:120px;align-content:end}
+.hb i{display:block;border-radius:6px 6px 2px 2px;min-height:4px}
+.hb b{font:700 16px "Inter Tight",sans-serif}
+.hb span{font-size:12px;color:var(--mut)}
+.hb[aria-pressed=true]{background:var(--soft);outline:2px solid var(--ink)}
+.hist h3{grid-column:1/-1;font-size:17px;margin-bottom:4px}
+.sgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,360px),1fr));gap:12px}
+.sc{display:grid;gap:10px;border:1px solid var(--line);border-radius:16px;padding:14px 16px;background:var(--bg);color:var(--ink);text-align:start;cursor:pointer;width:100%}
+.sc:hover{border-color:var(--acc)}
+.sc .hd{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px;align-items:center}
+.sc .s{display:block;font-weight:600;line-height:1.3}
+.sc .m{display:block;font-size:13px;color:var(--mut);margin-top:4px}
+.sc .ring{color:var(--ink)}
+.sc .mini{margin:0}
+.sc .fg{display:flex;flex-wrap:wrap;gap:4px 16px;font-size:13px;color:var(--mut)}
+.sc .fg b{color:var(--ink);font-size:15px}.sc .fg .vr b{color:var(--vac)}
+.tags{display:flex;flex-wrap:wrap;gap:6px}
+.tag{font-size:12px;padding:3px 9px;border-radius:99px;background:color-mix(in srgb,var(--coral) 18%,transparent);color:var(--vac);font-weight:500}
+.tag.ok{background:color-mix(in srgb,var(--fill) 14%,transparent);color:var(--acc)}
+.dsum{display:flex;align-items:center;gap:18px;flex-wrap:wrap;margin-bottom:6px}
+.dsum .ring{color:var(--ink)}
+.dsum .pfig span{color:var(--mut)}.dsum .pfig .v b{color:var(--vac)}
+.pr{display:grid;grid-template-columns:minmax(0,13em) minmax(0,1fr) 4.5em;gap:10px;align-items:center;font-size:14px;padding:5px 0;border-bottom:1px solid var(--line)}
+.pr a{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.pr .t{display:flex;height:12px;border-radius:3px;overflow:hidden;background:var(--soft)}
+.pr .t i{height:100%}.pr .f{background:var(--fill)}.pr .v{background:var(--coral)}
+.pr .c{text-align:end}.pr .c b{color:var(--vac)}
+@media(max-width:520px){.pr{grid-template-columns:minmax(0,1fr) 4.5em}.pr .t{grid-column:1/-1;grid-row:2}}
+</style>
+<section class="sec" id="v-schools" hidden>
+  <div class="shd"><div><div class="cat">School lookup</div><h2>Find a school</h2><p>Search any government secondary or senior secondary school to see every sanctioned seat there — filled and vacant — post by post.</p><div class="pfig" id="s-figs"></div></div><div class="rg" id="s-ring"></div></div>
+  <div id="s-load" class="load"></div>
+  <div id="s-body" hidden>
+    <div class="sbox"><div class="ctl">
+      <input type="search" id="s-q" placeholder="School name, UDISE code or village" aria-label="Search schools">
+      <select id="s-d" aria-label="District"></select>
+      <select id="s-b" aria-label="Block"></select>
+      <select id="s-p" aria-label="Has vacant post"></select>
+      <select id="s-o" aria-label="Sort schools"><option value="def">District and block order</option><option value="v">Most vacant seats</option><option value="r">Highest vacancy rate</option><option value="n">Name A–Z</option></select>
+    </div></div>
+    <div class="hist" id="s-hist"></div>
+    <p class="cnt" id="s-cnt"></p>
+    <div class="sgrid" id="s-res"></div>
+    <button class="more" id="s-more" type="button" hidden>Show 50 more</button>
+  </div>
+</section>
+
+</div>
+</main>
+
+<style>
+dialog{border:0;border-radius:16px;padding:0;max-width:min(680px,94vw);width:100%;background:var(--bg);color:var(--ink);box-shadow:0 20px 60px #0006}
+dialog::backdrop{background:#00241fb0}
+.dh{background:var(--g);color:#fff;padding:18px 20px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:12px}
+.dh h3{font-size:20px}.dh p{margin:6px 0 0;color:var(--lime);font-size:14px}
+.x{background:#ffffff22;color:#fff;border:0;width:44px;cursor:pointer;font-size:20px}
+.dbd{padding:16px 20px 20px;max-height:70vh;overflow:auto}
+.dbd h4{margin:16px 0 8px;font:600 16px "Inter Tight",sans-serif}
+.dbd table{width:100%;border-collapse:collapse;font-size:14px}
+.dbd th,.dbd td{padding:7px 8px;border-bottom:1px solid var(--line);text-align:start;vertical-align:top}
+.dbd th{font-size:13px;color:var(--mut);font-weight:500}
+.dbd td.r,.dbd th.r{text-align:end}
+.dbd .vac{color:var(--vac);font-weight:600}
+</style>
+<dialog id="dlg"><div class="dh"><div><h3 id="d-t"></h3><p id="d-s"></p></div><button class="x" id="d-x" type="button" aria-label="Close">×</button></div><div class="dbd" id="d-b"></div></dialog>
+
+<style>
+.info{background:var(--soft);padding:34px 0}
+.info .g{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:24px}
+.info h3{font-size:18px;margin-bottom:8px}
+.info p{margin:0 0 8px;font-size:15px;color:var(--mut)}
+footer{background:var(--g);color:var(--lime);padding:22px 0;font-size:14px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}
+footer b{color:#fff}footer a{color:#fff}
+</style>
+<section class="info">
+  <div class="wrap g">
+    <div><h3>How to read this</h3><p><b>Filled</b> means an employee name is mapped to the sanctioned post on the school profile. <b>Vacant</b> means no employee is shown against it. <b>Vacancy rate</b> is vacant ÷ sanctioned.</p></div>
+    <div><h3>Source</h3><p>Compiled from public school profiles on the <a href="https://rajshaladarpan.rajasthan.gov.in/">Rajasthan Shala Darpan portal</a> (Citizen Corner). Snapshot: <span id="i-date">—</span>. Dataset via the open <a href="https://github.com/460kbps/BCI-Vacant-Seats">BCI-Vacant-Seats</a> compilation.</p></div>
+    <div><h3>Disclaimer</h3><p>This is an unofficial, automated compilation for public awareness — not a Government of Rajasthan website, recruitment notice or legal record. Status can change after the scan date; verify on Shala Darpan or with the school.</p></div>
+  </div>
+</section>
+<footer><div class="wrap"><span>Made by <b>ADI</b></span><span>Rajasthan School Vacancy Hub · <span id="f-date"></span></span></div></footer>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const fmt=n=>Number(n).toLocaleString('en-IN');
+const pct=(v,t)=>t?(v/t*100).toFixed(1)+'%':'—';
+const fdate=s=>{const d=new Date(s);return isNaN(d)?'':d.toLocaleDateString('en-IN',{day:'numeric',month:'short',year:'numeric'})};
+function ring(r,sz,w,track,col,fs){const c=sz/2,R=(sz-w)/2,C=2*Math.PI*R,v=Math.max(0,Math.min(100,+r));
+  return `<svg class="ring" width="${sz}" height="${sz}" viewBox="0 0 ${sz} ${sz}" role="img" aria-label="${v}% vacant"><circle cx="${c}" cy="${c}" r="${R}" fill="none" stroke="${track}" stroke-width="${w}"/><circle cx="${c}" cy="${c}" r="${R}" fill="none" stroke="${col}" stroke-width="${w}" stroke-linecap="round" stroke-dasharray="${(C*v/100).toFixed(1)} ${C.toFixed(1)}" transform="rotate(-90 ${c} ${c})"/><text x="${c}" y="${c}" text-anchor="middle" dominant-baseline="central" font-size="${fs}" font-weight="700" fill="currentColor">${v.toFixed(v>=10||v===0?0:1)}%</text></svg>`}
+const heat=t=>`color-mix(in oklab,#ff6f59 ${Math.round(t*100)}%,#e6f5c8)`;
+
+async function getJSON(url,bar){
+  const r=await fetch(url);if(!r.ok)throw new Error(r.status);
+  if(!bar||!r.body)return r.json();
+  const rd=r.body.getReader(),parts=[];let got=0;
+  for(;;){const{done,value}=await rd.read();if(done)break;parts.push(value);got+=value.length;bar(got)}
+  const all=new Uint8Array(got);let o=0;for(const p of parts){all.set(p,o);o+=p.length}
+  return JSON.parse(new TextDecoder().decode(all));
+}
+const progHTML=(label)=>`<div>${esc(label)} <span class="num" data-b>0 KB</span></div><div class="prog"><i data-p></i></div>`;
+function progress(el,label,est){el.innerHTML=progHTML(label);el.hidden=false;const b=el.querySelector('[data-b]'),p=el.querySelector('[data-p]');
+  return n=>{b.textContent=(n/1048576).toFixed(1)+' MB received';p.style.width=Math.min(98,n/est*100)+'%'}}
+
+let IDX=null,cat='all';
+const CATS={all:'All'};
+
+/* ---------- home ---------- */
+function renderHero(){
+  const t=IDX.totals;
+  $('h-title').textContent=`${fmt(t.vacant)} sanctioned school posts in Rajasthan are vacant`;
+  $('h-sub').textContent=`That is ${t.vacancy_rate}% of ${fmt(t.posts)} sanctioned posts across ${fmt(t.schools_scanned)} government secondary and senior secondary schools, per public Shala Darpan profiles on ${fdate(IDX.generated_at)}.`;
+  $('h-ring').innerHTML=ring(t.vacancy_rate,118,14,'#ffffff26','#ff6f59',26)+`<p><b>About 3 in every 10</b> sanctioned seats have no employee mapped to them on the portal.</p>`;
+  $('h-cats').innerHTML=[...IDX.categories].sort((a,b)=>b.vacant-a.vacant).map(c=>{const r=c.sanctioned?c.vacant/c.sanctioned*100:0;
+    return `<button class="cc" type="button" data-cat="${esc(c.id)}">${ring(r.toFixed(1),58,8,'#00463c22','#e0472f',14)}<span><b>${esc(c.label)}</b><span class="vv num">${fmt(c.vacant)} vacant</span> <span>of ${fmt(c.sanctioned)}</span></span></button>`}).join('');
+  const g=t.groups||{};
+  const figs=[['Sanctioned',fmt(t.posts)],['Filled',fmt(t.filled)],['Vacant',fmt(t.vacant),'v'],['Basic Computer Instructor vacant',g.BCI?fmt(g.BCI.vacant):'—','v'],['Schools scanned',fmt(t.schools_scanned)],['Districts · blocks',`${t.districts} · ${t.blocks}`]];
+  $('h-figs').innerHTML=figs.map(f=>`<div class="${f[2]||''}"><b class="num">${esc(f[1])}</b><span>${esc(f[0])}</span></div>`).join('');
+  const top=[...IDX.posts].sort((a,b)=>b.vacant-a.vacant).slice(0,9),mx=Math.max(...top.map(p=>p.posts));
+  $('h-bars').innerHTML=top.map(p=>`<a class="br" href="#p-${esc(p.slug)}"><span class="nm">${esc(p.name)}</span><span class="trk"><i class="f" style="width:${p.filled/mx*100}%"></i><i class="v" style="width:${p.vacant/mx*100}%"></i></span><span class="n num">${fmt(p.vacant)}</span></a>`).join('');
+  $('i-date').textContent=$('f-date').textContent=fdate(IDX.generated_at);
+  IDX.categories.forEach(c=>CATS[c.id]=c.label);
+  $('p-cats').innerHTML=Object.entries(CATS).map(([k,v])=>`<button class="chip" type="button" data-c="${esc(k)}" aria-pressed="${k===cat}">${esc(v)}</button>`).join('');
+  const o=IDX.omitted;if(o&&o.post_types)$('p-omit').textContent=`${o.post_types} post types (${fmt(o.posts)} posts) are not listed because every sanctioned seat in them was vacant at scan time and no school had them filled.`;
+}
+function renderPosts(){
+  const q=$('p-q').value.trim().toLowerCase(),s=$('p-sort').value;
+  let L=IDX.posts.filter(p=>(cat==='all'||p.category===cat)&&(!q||p.name.toLowerCase().includes(q)||p.category_label.toLowerCase().includes(q)));
+  const by={vacant:(a,b)=>b.vacant-a.vacant,posts:(a,b)=>b.posts-a.posts,rate:(a,b)=>b.vacancy_rate-a.vacancy_rate||b.vacant-a.vacant,name:(a,b)=>a.name.localeCompare(b.name)}[s];
+  L.sort(by);
+  $('p-list').innerHTML=L.length?L.map(p=>`<a class="pc" href="#p-${esc(p.slug)}"><div class="hd"><div><h3>${esc(p.name)}</h3><div class="cat">${esc(p.category_label)} · ${fmt(p.schools)} schools</div></div>${ring(p.vacancy_rate,54,7,'var(--soft)',heat(Math.min(1,p.vacancy_rate/60)).replace('#e6f5c8','#9bd17a'),13)}</div>
+  <div class="row"><span><b class="num">${fmt(p.posts)}</b> sanctioned</span><span><b class="num">${fmt(p.filled)}</b> filled</span><span class="vr"><b class="num">${fmt(p.vacant)}</b> vacant · ${p.vacancy_rate}%</span></div>
+  <div class="mini"><i class="f" style="width:${p.filled/p.posts*100}%"></i><i class="v" style="width:${p.vacant/p.posts*100}%"></i></div></a>`).join(''):'<div class="empty">No post type matches that search.</div>';
+}
+$('p-q').addEventListener('input',renderPosts);$('p-sort').addEventListener('change',renderPosts);
+$('p-cats').addEventListener('click',e=>{const b=e.target.closest('[data-c]');if(!b)return;cat=b.dataset.c;
+  for(const c of $('p-cats').children)c.setAttribute('aria-pressed',c.dataset.c===cat);renderPosts()});
+
+/* ---------- post view ---------- */
+const POST={slug:null,d:null,shown:50,list:[],dAll:false};
+async function openPost(slug){
+  const meta=IDX.posts.find(p=>p.slug===slug);
+  if(!meta){location.hash='home';return}
+  $('q-name').textContent=meta.name;
+  $('q-figs').innerHTML=[['Sanctioned',meta.posts],['Filled',meta.filled],['Vacant',meta.vacant,'v'],['Vacancy rate',meta.vacancy_rate+'%','v'],['Schools',meta.schools]].map(f=>`<div class="${f[2]||''}"><b class="num">${esc(typeof f[1]==='number'?fmt(f[1]):f[1])}</b><span>${f[0]}</span></div>`).join('');
+  $('q-cat').textContent=meta.category_label;
+  $('q-ring').innerHTML=ring(meta.vacancy_rate,112,13,'#ffffff26','#ff6f59',24);
+  $('q-bar').innerHTML=`<i class="f" style="width:${meta.filled/meta.posts*100}%"></i><i class="v" style="width:${meta.vacant/meta.posts*100}%"></i>`;
+  document.title=meta.name+' — Rajasthan School Vacancy Hub';
+  if(POST.slug===slug&&POST.d){applyPendingPost();return}
+  POST.slug=slug;POST.d=null;$('q-body').hidden=true;
+  const bar=progress($('q-load'),'Loading every seat for this post…',meta.posts*34+60000);
+  try{const d=await getJSON(`data/post/${slug}.json`,bar);if(POST.slug!==slug)return;prepPost(d)}
+  catch(e){$('q-load').textContent='Could not load this post. Please reload the page.'}
+}
+function opt(el,first,vals,keep){const cur=keep?el.value:'all';el.innerHTML=`<option value="all">${esc(first)}</option>`+vals.map(([v,l])=>`<option value="${esc(v)}">${esc(l)}</option>`).join('');el.value=vals.some(([v])=>String(v)===cur)?cur:'all'}
+function prepPost(d){
+  POST.d=d;const D=d.dict,S=d.schools;
+  d._s=S.map(s=>(s[3]+' '+s[2]+' '+s[4]+' '+s[5]).toLowerCase());
+  d._sub=D.subjects.map(x=>x.toLowerCase());
+  // district summary
+  const agg=D.districts.map((n,i)=>({i,n,f:0,v:0}));
+  const subj=new Map(),cur=new Map();
+  for(const r of d.rows){const a=agg[S[r[0]][0]];r[3]?a.f++:a.v++;subj.set(r[2],(subj.get(r[2])||0)+1);if(r[3])cur.set(r[7],(cur.get(r[7])||0)+1)}
+  d._agg=agg.filter(a=>a.f+a.v).sort((a,b)=>b.v-a.v||b.f-a.f);
+  opt($('q-d'),'All districts',d._agg.map(a=>[a.i,a.n]).sort((a,b)=>a[1].localeCompare(b[1])));
+  const subs=[...subj.keys()].filter(k=>D.subjects[k]).sort((a,b)=>D.subjects[a].localeCompare(D.subjects[b]));
+  opt($('q-sub'),'All subjects',subs.map(k=>[k,D.subjects[k]]));$('q-sub').hidden=subs.length<2;
+  const sv=new Map();for(const r of d.rows){if(!D.subjects[r[2]])continue;const e=sv.get(r[2])||[0,0];r[3]?e[0]++:e[1]++;sv.set(r[2],e)}
+  const SL=[...sv.entries()].sort((a,b)=>b[1][1]-a[1][1]).slice(0,14),smx=Math.max(1,...SL.map(x=>x[1][0]+x[1][1]));
+  $('q-subj').hidden=SL.length<2;
+  $('q-subl').innerHTML=SL.map(([k,[f,v]])=>`<button class="dr" type="button" data-sub="${k}"><span class="dn">${esc(D.subjects[k])}</span><span class="t"><i class="f" style="width:${f/smx*100}%"></i><i class="v" style="width:${v/smx*100}%"></i></span><span class="n num">${fmt(v)}</span></button>`).join('');
+  const curs=[...cur.keys()].filter(k=>D.current[k]);
+  opt($('q-cur'),'Any current status',curs.map(k=>[k,D.current[k]]));$('q-cur').hidden=curs.length<2;
+  $('q-q').value='';$('q-s').value='all';POST.dAll=false;
+  fillBlocks();drawDist();filterPost();
+  $('q-load').hidden=true;$('q-body').hidden=false;applyPendingPost();
+}
+function fillBlocks(){const d=POST.d,dv=$('q-d').value;
+  const used=new Set(d.schools.map(s=>s[1]));
+  const bl=d.blocks.map((b,i)=>[i,b[1],b[0]]).filter(b=>used.has(b[0])&&(dv==='all'||String(b[2])===dv)).sort((a,b)=>a[1].localeCompare(b[1]));
+  opt($('q-b'),'All blocks',bl.map(b=>[b[0],b[1]]),true)}
+function drawDist(){const d=POST.d,A=POST.dAll?d._agg:d._agg.slice(0,12),mx=Math.max(...d._agg.map(a=>a.f+a.v)),sel=$('q-d').value;
+  $('q-dist').innerHTML=A.map(a=>`<button class="dr" type="button" data-d="${a.i}" aria-pressed="${String(a.i)===sel}"><span class="dn">${esc(a.n)}</span><span class="t"><i class="f" style="width:${a.f/mx*100}%"></i><i class="v" style="width:${a.v/mx*100}%"></i></span><span class="n num">${fmt(a.v)}</span></button>`).join('');
+  $('q-dmore').hidden=d._agg.length<=12;$('q-dmore').textContent=POST.dAll?'Show top 12':`Show all ${d._agg.length} districts`}
+let tq;
+function filterPost(){const d=POST.d;if(!d)return;
+  const q=$('q-q').value.trim().toLowerCase(),dv=$('q-d').value,bv=$('q-b').value,st=$('q-s').value,sb=$('q-sub').value,cu=$('q-cur').value,S=d.schools;
+  const out=[];let f=0,v=0;
+  for(const r of d.rows){const s=S[r[0]];
+    if(dv!=='all'&&String(s[0])!==dv)continue;
+    if(bv!=='all'&&String(s[1])!==bv)continue;
+    if(st==='v'&&r[3]||st==='f'&&!r[3])continue;
+    if(sb!=='all'&&String(r[2])!==sb)continue;
+    if(cu!=='all'&&(!r[3]||String(r[7])!==cu))continue;
+    if(q&&!(d._s[r[0]].includes(q)||(r[4]&&r[4].toLowerCase().includes(q))||d._sub[r[2]].includes(q)))continue;
+    out.push(r);r[3]?f++:v++}
+  POST.list=out;POST.shown=50;
+  $('q-cnt').innerHTML=`<span><b class="num">${fmt(out.length)}</b> seats · <b class="num">${fmt(v)}</b> vacant · <b class="num">${fmt(f)}</b> filled</span>`;
+  $('q-msg').textContent='';drawRes()}
+function drawRes(){const d=POST.d,D=d.dict,S=d.schools,B=d.blocks,L=POST.list.slice(0,POST.shown);
+  $('q-res').innerHTML=L.length?L.map(r=>{const s=S[r[0]],sub=D.subjects[r[2]];
+    return `<button class="rc" type="button" data-s="${r[0]}"><span class="s">${esc(s[3])}</span><span class="pill ${r[3]?'f':'v'}">${r[3]?'Filled':'Vacant'}</span><span class="m">${esc(D.districts[s[0]])} › ${esc(B[s[1]][1])}${s[4]?' · '+esc(s[4]):''}${sub?' · '+esc(sub):''}</span>${r[3]&&r[4]?`<span class="e">${esc(r[4])}${D.current[r[7]]?' · <span class="m">'+esc(D.current[r[7]])+'</span>':''}</span>`:''}</button>`}).join(''):'<div class="empty">No seats match these filters.</div>';
+  $('q-more').hidden=POST.list.length<=POST.shown}
+['q-b','q-s','q-sub','q-cur'].forEach(id=>$(id).addEventListener('change',filterPost));
+$('q-d').addEventListener('change',()=>{fillBlocks();drawDist();filterPost()});
+$('q-q').addEventListener('input',()=>{clearTimeout(tq);tq=setTimeout(filterPost,200)});
+$('q-more').addEventListener('click',()=>{POST.shown+=50;drawRes()});
+$('q-dmore').addEventListener('click',()=>{POST.dAll=!POST.dAll;drawDist()});
+$('q-dist').addEventListener('click',e=>{const b=e.target.closest('[data-d]');if(!b)return;const v=b.dataset.d;$('q-d').value=$('q-d').value===v?'all':v;fillBlocks();drawDist();filterPost()});
+$('q-res').addEventListener('click',e=>{const b=e.target.closest('[data-s]');if(b)postSchool(+b.dataset.s)});
+$('q-csv').addEventListener('click',async()=>{const d=POST.d,D=d.dict,S=d.schools,B=d.blocks;
+  const c=x=>{x=String(x??'');return /[",\n]/.test(x)?'"'+x.replace(/"/g,'""')+'"':x};
+  const head=['District','Block','School code','School','Village','Panchayat','Post','Subject','Status','Employee','Original post','Original subject','Current status'];
+  const lines=[head.join(',')].concat(POST.list.map(r=>{const s=S[r[0]];return [D.districts[s[0]],B[s[1]][1],s[2],s[3],s[4],s[5],D.posts[r[1]],D.subjects[r[2]],r[3]?'Filled':'Vacant',r[4],D.orig_posts[r[5]],D.subjects[r[6]],D.current[r[7]]].map(c).join(',')}));
+  try{await navigator.clipboard.writeText(lines.join('\n'));$('q-msg').textContent=`Copied ${fmt(POST.list.length)} rows — paste into Excel or Google Sheets.`}
+  catch(e){$('q-msg').textContent='Copy was blocked by the browser. Narrow the filters and try again.'}});
+
+/* ---------- dialog ---------- */
+const dlg=$('dlg');
+function showDlg(t,s,html){$('d-t').textContent=t;$('d-s').textContent=s;$('d-b').innerHTML=html;try{dlg.showModal()}catch(e){dlg.setAttribute('open','')}}
+$('d-x').addEventListener('click',()=>dlg.close());
+dlg.addEventListener('click',e=>{if(e.target===dlg)dlg.close()});
+function postSchool(si){const d=POST.d,D=d.dict,s=d.schools[si],rows=d.rows.filter(r=>r[0]===si);
+  const html=`<h4>${esc(D.posts[rows[0]?.[1]]||'')} seats here</h4><div class="scroll"><table><thead><tr><th>Subject</th><th>Status</th><th>Employee</th><th>Current status</th></tr></thead><tbody>${rows.map(r=>`<tr><td>${esc(D.subjects[r[2]]||'—')}</td><td class="${r[3]?'':'vac'}">${r[3]?'Filled':'Vacant'}</td><td>${esc(r[4]||'—')}</td><td>${esc(D.current[r[7]]||'—')}</td></tr>`).join('')}</tbody></table></div><div id="d-all"><p class="note">Loading all post types at this school…</p></div>`;
+  showDlg(s[3],`${D.districts[s[0]]} › ${d.blocks[s[1]][1]}${s[4]?' · '+s[4]:''}`,html);
+  loadSchools().then(()=>{const e=SCH.byCode.get(s[2]);const el=$('d-all');if(el)el.innerHTML=e?allPostsTable(e):''}).catch(()=>{const el=$('d-all');if(el)el.innerHTML=''});
+}
+const rcol=r=>heat(Math.min(1,r/60)).replace('#e6f5c8','#9bd17a');
+const pname=slug=>{const m=IDX.posts.find(p=>p.slug===slug);return m?m.name:slug};
+function allPostsTable(e){const P=SCH.d.posts,rows=[];for(let i=0;i<e[5].length;i+=3)rows.push([e[5][i],e[5][i+1],e[5][i+2]]);
+  rows.sort((a,b)=>b[2]-a[2]||b[1]-a[1]);const t=e.t,v=e.v,r=t?v/t*100:0,mx=Math.max(1,...rows.map(x=>x[1]));
+  return `<h4>All post types at this school</h4><div class="dsum">${ring(r.toFixed(1),92,11,'var(--soft)',rcol(r),20)}<div class="pfig" style="margin:0"><div><b class="num">${fmt(t)}</b><span>Sanctioned</span></div><div><b class="num">${fmt(t-v)}</b><span>Filled</span></div><div class="v"><b class="num">${fmt(v)}</b><span>Vacant</span></div></div></div>
+  ${rows.map(x=>`<div class="pr"><a href="#p-${esc(P[x[0]])}">${esc(pname(P[x[0]]))}</a><span class="t"><i class="f" style="width:${(x[1]-x[2])/mx*100}%"></i><i class="v" style="width:${x[2]/mx*100}%"></i></span><span class="c num">${x[2]?`<b>${x[2]}</b>`:'0'} / ${x[1]}</span></div>`).join('')}
+  <p class="note">Vacant / sanctioned for each post. UDISE code ${esc(e[0])}. Verify on the official <a href="https://rajshaladarpan.rajasthan.gov.in/">Shala Darpan</a> school profile.</p>`}
+
+/* ---------- schools view ---------- */
+const SCH={d:null,p:null,shown:50,list:[],bk:null};
+const BK=[['0%','Fully staffed'],['1–25%','Few gaps'],['25–50%','Many gaps'],['50–75%','Most empty'],['75–100%','Nearly empty']];
+const bOf=s=>!s.v?0:s.r<=25?1:s.r<=50?2:s.r<=75?3:4;
+function loadSchools(bar){if(SCH.p)return SCH.p;
+  SCH.p=getJSON('data/schools.json',bar).then(d=>{SCH.d=d;
+    for(const s of d.schools){let t=0,v=0;for(let k=0;k<s[5].length;k+=3){t+=s[5][k+1];v+=s[5][k+2]}s.t=t;s.v=v;s.r=t?v/t*100:0;s.b=bOf(s)}
+    SCH.byCode=new Map(d.schools.map(s=>[s[0],s]));d._s=d.schools.map(s=>(s[1]+' '+s[0]+' '+s[4]).toLowerCase());return d}).catch(e=>{SCH.p=null;throw e});
+  return SCH.p}
+let schReady=false;
+async function openSchools(){document.title='Find a school — Rajasthan School Vacancy Hub';if(schReady){applyPendingSchools();return}
+  if(IDX){const t=IDX.totals;$('s-ring').innerHTML=ring(t.vacancy_rate,112,13,'#ffffff26','#ff6f59',24)}
+  const bar=progress($('s-load'),'Loading the school index…',2730000);
+  try{await loadSchools(bar)}catch(e){$('s-load').textContent='Could not load the school index. Please reload the page.';return}
+  const d=SCH.d;schReady=true;
+  const withV=d.schools.filter(s=>s.v).length;
+  $('s-figs').innerHTML=[['Schools',fmt(d.schools.length)],['With a vacant seat',fmt(withV),'v'],['Fully staffed',fmt(d.schools.length-withV)],['Districts',d.districts.length]].map(f=>`<div class="${f[2]||''}"><b class="num">${esc(f[1])}</b><span>${f[0]}</span></div>`).join('');
+  opt($('s-d'),'All districts',d.districts.map((n,i)=>[i,n]));sBlocks();
+  opt($('s-p'),'Any post type',IDX.posts.map(p=>[d.posts.indexOf(p.slug),'Vacant: '+p.name]).filter(x=>x[0]>=0).sort((a,b)=>a[1].localeCompare(b[1])));
+  $('s-load').hidden=true;$('s-body').hidden=false;filterSch();applyPendingSchools()}
+function sBlocks(){const d=SCH.d,dv=$('s-d').value,set=new Set();for(const s of d.schools)if(dv==='all'||String(s[2])===dv)set.add(s[3]);
+  opt($('s-b'),'All blocks',[...set].map(i=>[i,d.blocks[i]]).sort((a,b)=>a[1].localeCompare(b[1])),true)}
+function filterSch(){const d=SCH.d,q=$('s-q').value.trim().toLowerCase(),dv=$('s-d').value,bv=$('s-b').value,pv=$('s-p').value,o=$('s-o').value,pre=[],H=[0,0,0,0,0];
+  d.schools.forEach((s,i)=>{if(dv!=='all'&&String(s[2])!==dv)return;if(bv!=='all'&&String(s[3])!==bv)return;
+    if(pv!=='all'){let ok=false;for(let k=0;k<s[5].length;k+=3)if(String(s[5][k])===pv&&s[5][k+2]>0){ok=true;break}if(!ok)return}
+    if(q&&!d._s[i].includes(q))return;pre.push(s);H[s.b]++});
+  const out=SCH.bk==null?pre:pre.filter(s=>s.b===SCH.bk);
+  if(o==='v')out.sort((a,b)=>b.v-a.v||b.r-a.r);else if(o==='r')out.sort((a,b)=>b.r-a.r||b.v-a.v);else if(o==='n')out.sort((a,b)=>a[1].localeCompare(b[1]));
+  const hm=Math.max(1,...H),cols=['#7fc8a9',heat(.15),heat(.45),heat(.75),'#ff6f59'];
+  $('s-hist').innerHTML=`<h3>Schools by vacancy rate</h3>`+H.map((n,k)=>`<button class="hb" type="button" data-b="${k}" aria-pressed="${SCH.bk===k}"><b class="num">${fmt(n)}</b><i style="height:${Math.max(4,n/hm*80)}px;background:${cols[k]}"></i><span>${BK[k][0]}<br>${BK[k][1]}</span></button>`).join('');
+  let t=0,v=0;for(const s of out){t+=s.t;v+=s.v}
+  SCH.list=out;SCH.shown=50;
+  $('s-cnt').innerHTML=`<span><b class="num">${fmt(out.length)}</b> schools · <b class="num">${fmt(v)}</b> vacant of <b class="num">${fmt(t)}</b> seats${t?' · '+pct(v,t):''}</span>${SCH.bk!=null?' <button class="more" style="margin:0;min-height:36px;padding:4px 12px" type="button" id="s-clr">Clear rate filter</button>':''}`;drawSch()}
+function drawSch(){const d=SCH.d,P=d.posts,L=SCH.list.slice(0,SCH.shown);
+  $('s-res').innerHTML=L.length?L.map(s=>{const top=[];for(let k=0;k<s[5].length;k+=3)if(s[5][k+2])top.push([s[5][k],s[5][k+2]]);top.sort((a,b)=>b[1]-a[1]);
+    return `<button class="sc" type="button" data-c="${esc(s[0])}"><span class="hd"><span><span class="s">${esc(s[1])}</span><span class="m">${esc(d.districts[s[2]])} › ${esc(d.blocks[s[3]])}${s[4]?' · '+esc(s[4]):''}</span></span>${ring(s.r.toFixed(1),56,7,'var(--soft)',rcol(s.r),13)}</span>
+    <span class="mini"><i class="f" style="width:${s.t?(s.t-s.v)/s.t*100:0}%"></i><i class="v" style="width:${s.t?s.v/s.t*100:0}%"></i></span>
+    <span class="fg"><span><b class="num">${fmt(s.t)}</b> sanctioned</span><span><b class="num">${fmt(s.t-s.v)}</b> filled</span><span class="vr"><b class="num">${fmt(s.v)}</b> vacant</span></span>
+    <span class="tags">${top.length?top.slice(0,3).map(x=>`<span class="tag">${esc(pname(P[x[0]]))} · ${x[1]}</span>`).join('')+(top.length>3?`<span class="tag">+${top.length-3} more</span>`:''):'<span class="tag ok">Every sanctioned seat filled</span>'}</span></button>`}).join(''):'<div class="empty">No school matches. Try the UDISE code or a shorter name.</div>';
+  $('s-more').hidden=SCH.list.length<=SCH.shown}
+let ts;
+$('s-q').addEventListener('input',()=>{clearTimeout(ts);ts=setTimeout(filterSch,200)});
+$('s-d').addEventListener('change',()=>{sBlocks();filterSch()});
+['s-b','s-p','s-o'].forEach(id=>$(id).addEventListener('change',filterSch));
+$('s-hist').addEventListener('click',e=>{const b=e.target.closest('[data-b]');if(!b)return;const k=+b.dataset.b;SCH.bk=SCH.bk===k?null:k;filterSch()});
+$('s-cnt').addEventListener('click',e=>{if(e.target.id==='s-clr'){SCH.bk=null;filterSch()}});
+$('s-more').addEventListener('click',()=>{SCH.shown+=50;drawSch()});
+$('s-res').addEventListener('click',e=>{const b=e.target.closest('[data-c]');if(!b)return;const s=SCH.byCode.get(b.dataset.c);
+  showDlg(s[1],`${SCH.d.districts[s[2]]} › ${SCH.d.blocks[s[3]]}${s[4]?' · '+s[4]:''}`,allPostsTable(s))});
+
+$('q-subl').addEventListener('click',e=>{const b=e.target.closest('[data-sub]');if(!b)return;const v=b.dataset.sub;$('q-sub').value=$('q-sub').value===v?'all':v;filterPost();$('q-q').scrollIntoView({behavior:'smooth',block:'center'})});
+$('h-cats').addEventListener('click',e=>{const b=e.target.closest('[data-cat]');if(!b)return;cat=b.dataset.cat;
+  for(const c of $('p-cats').children)c.setAttribute('aria-pressed',c.dataset.c===cat);renderPosts();$('v-home').scrollIntoView({behavior:'smooth'})});
+
+/* ---------- district heat map ---------- */
+let DZ=null,dzSel=null,pendingDist=null;
+function dzAgg(){const p=$('dz-p').value,A=DZ.districts.map((n,i)=>({i,n,a:0,v:0,s:DZ.schools[i]}));
+  for(const m of DZ.m)if(p==='all'||String(m[1])===p){A[m[0]].a+=m[2];A[m[0]].v+=m[3]}
+  A.forEach(x=>x.r=x.a?x.v/x.a*100:-1);return A}
+function renderDZ(){if(!DZ)return;const A=dzAgg(),s=$('dz-s').value,ok=A.filter(x=>x.a);
+  const lo=Math.min(...ok.map(x=>x.r)),hi=Math.max(...ok.map(x=>x.r)),sp=hi-lo||1;
+  A.sort(s==='name'?(a,b)=>a.n.localeCompare(b.n):s==='vacant'?(a,b)=>b.v-a.v:(a,b)=>b.r-a.r);
+  $('dz-grid').innerHTML=A.map(x=>x.a?`<button class="ht" type="button" data-d="${x.i}" aria-pressed="${x.i===dzSel}" style="background:${heat((x.r-lo)/sp)}"><span class="n">${esc(x.n)}</span><b class="num">${x.r.toFixed(1)}%</b><span class="num">${fmt(x.v)} of ${fmt(x.a)} vacant</span></button>`:`<div class="ht na"><span class="n">${esc(x.n)}</span><b>—</b><span>No seats</span></div>`).join('');
+  $('dz-min').textContent=ok.length?lo.toFixed(1)+'% vacant':'';$('dz-max').textContent=ok.length?hi.toFixed(1)+'%':'';
+  renderDZPanel()}
+function renderDZPanel(){const el=$('dz-panel');if(dzSel==null){el.hidden=true;return}
+  const P=DZ.posts,L=DZ.m.filter(m=>m[0]===dzSel);let a=0,v=0;L.forEach(m=>{a+=m[2];v+=m[3]});
+  const top=[...L].sort((x,y)=>y[3]-x[3]).slice(0,10),mx=Math.max(1,...top.map(m=>m[2]));
+  const nm=i=>{const p=IDX.posts.find(q=>q.slug===P[i]);return p?p.name:P[i]};
+  el.innerHTML=`<div>${ring(a?(v/a*100).toFixed(1):0,120,14,'var(--soft)','#ff6f59',26)}</div><div><h3>${esc(DZ.districts[dzSel])}</h3><p class="note" style="margin:6px 0 14px">${fmt(v)} vacant of ${fmt(a)} sanctioned seats across ${fmt(DZ.schools[dzSel])} schools · all post types</p>
+  <div class="pb">${top.map(m=>`<a href="#p-${esc(P[m[1]])}" data-dd="${dzSel}"><span class="nm">${esc(nm(m[1]))}</span><span class="t"><i class="f" style="width:${(m[2]-m[3])/mx*100}%"></i><i class="v" style="width:${m[3]/mx*100}%"></i></span><span class="c num">${fmt(m[3])}</span></a>`).join('')}</div>
+  <div class="acts"><button class="btn" type="button" id="dz-go">See schools in ${esc(DZ.districts[dzSel])}</button><button class="more" style="margin:0" type="button" id="dz-x">Close</button></div></div>`;
+  el.hidden=false}
+$('dz-p').addEventListener('change',renderDZ);$('dz-s').addEventListener('change',renderDZ);
+$('dz-grid').addEventListener('click',e=>{const b=e.target.closest('[data-d]');if(!b)return;const i=+b.dataset.d;dzSel=dzSel===i?null:i;renderDZ();if(dzSel!=null)$('dz-panel').scrollIntoView({behavior:'smooth',block:'nearest'})});
+$('dz-panel').addEventListener('click',e=>{
+  if(e.target.id==='dz-x'){dzSel=null;renderDZ();return}
+  if(e.target.id==='dz-go'){pendingDist=DZ.districts[dzSel];location.hash='schools';return}
+  const a=e.target.closest('[data-dd]');if(a)pendingPostDist=DZ.districts[+a.dataset.dd]});
+let pendingPostDist=null;
+function applyPendingSchools(){if(!pendingDist||!SCH.d)return;const i=SCH.d.districts.indexOf(pendingDist);pendingDist=null;if(i<0)return;$('s-d').value=String(i);sBlocks();filterSch()}
+function applyPendingPost(){if(!pendingPostDist||!POST.d)return;const i=POST.d.dict.districts.indexOf(pendingPostDist);pendingPostDist=null;if(i<0)return;$('q-d').value=String(i);fillBlocks();drawDist();filterPost()}
+
+/* ---------- routing ---------- */
+function route(){const h=location.hash.slice(1)||'home';if(dlg.open)dlg.close();
+  const isPost=h.startsWith('p-'),isSch=h==='schools',isHome=!isPost&&!isSch;
+  $('v-home').hidden=!isHome;$('v-home-hero').hidden=!isHome;$('v-cats').hidden=!isHome;$('v-dist').hidden=!isHome;$('v-post').hidden=!isPost;$('v-schools').hidden=!isSch;
+  $('n-home').toggleAttribute('aria-current',isHome||isPost);$('n-schools').toggleAttribute('aria-current',isSch);
+  if(isHome)document.title='Rajasthan School Vacancy Hub';
+  if(isPost)openPost(h.slice(2));if(isSch)openSchools();
+  if(!isHome)window.scrollTo(0,0)}
+window.addEventListener('hashchange',route);
+getJSON('data/index.json').then(d=>{IDX=d;renderHero();renderPosts();route();return getJSON('data/districts.json').then(d=>{DZ=d;
+  $('dz-p').innerHTML='<option value="all">All post types</option>'+(IDX?IDX.posts:[]).map(p=>[d.posts.indexOf(p.slug),p.name]).filter(x=>x[0]>=0).sort((a,b)=>a[1].localeCompare(b[1])).map(x=>`<option value="${x[0]}">${esc(x[1])}</option>`).join('');
+  renderDZ()}).catch(()=>{$('dz-grid').innerHTML='<div class="empty">Could not load district data.</div>'})}).catch(()=>{$('h-title').textContent='Could not load the data. Please reload the page.'});
+}
+</script>
+</body>
+</html>
