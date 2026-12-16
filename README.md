@@ -14,7 +14,7 @@ An unofficial hub of sanctioned, filled and vacant posts in Rajasthan government
 It is a static site. Serve the folder with any web server, e.g. `python3 -m http.server`, and open `index.html`. To host on GitHub Pages, enable Pages for the `main` branch (root folder).
 
 ## Data
-Snapshot of 16 Dec 2026, from public school profiles on the [Rajasthan Shala Darpan portal](https://rajshaladarpan.rajasthan.gov.in/), via the open [BCI-Vacant-Seats](https://github.com/460kbps/BCI-Vacant-Seats) compilation.
+Snapshot of 16 Dec 2026, from public school profiles on the [Rajasthan Shala Darpan portal](https://rajshaladarpan.rajasthan.gov.in/).
 
 ## Disclaimer
 Unofficial, automated compilation for public awareness. Not a Government of Rajasthan website, recruitment notice or legal record. Verify details on Shala Darpan or with the school.
